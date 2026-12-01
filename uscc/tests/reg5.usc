@@ -1,0 +1,31 @@
+// reg5.usc
+// Register allocation test with a switch statement inside a for loop
+
+int main() {
+    int i;
+    int even = 0;
+    int odd = 0;
+    int other = 0;
+    int scale = 2;
+
+    for (i = 0; i < 6; ++i) {
+        switch (i) {
+            case 0:
+                even = even + scale;
+                break;
+            case 1:
+                odd = odd + scale * i;
+                break;
+            case 2:
+                even = even + scale * i;
+                break;
+            default:
+                other = other + i - scale;
+                break;
+        }
+        scale = scale + 1;
+    }
+
+    printf("%d %d %d\n", even, odd, other);
+    return 0;
+}

@@ -1,0 +1,24 @@
+// reg4.usc
+// Register allocation test with a for loop nested in a do-while loop
+
+int main() {
+    int outer = 0;
+    int x = 1;
+    int y = 2;
+    int z = 3;
+    int w = 4;
+
+    do {
+        int inner;
+        for (inner = 0; inner < 3; ++inner) {
+            x = x + y;
+            y = y + inner;
+        }
+        z = z + x;
+        w = w + z - y;
+        ++outer;
+    } while (outer < 2);
+
+    printf("%d %d %d %d\n", x, y, z, w);
+    return 0;
+}

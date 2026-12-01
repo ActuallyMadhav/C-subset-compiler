@@ -1,0 +1,57 @@
+********** USCC REGISTER ALLOCATION **********
+********** Function: show
+NUM_COLORS=6
+Found neighbors=0 for %5 [16r,192r:0)[192r,208r:1) 0@16r 1@192r  weight:8.530405e-03
+Removal: %5 [16r,192r:0)[192r,208r:1) 0@16r 1@192r  weight:8.530405e-03
+Assigning to physical register EBX: %5 [16r,192r:0)[192r,208r:1) 0@16r 1@192r  weight:8.530405e-03
+********** USCC REGISTER ALLOCATION **********
+********** Function: main
+NUM_COLORS=6
+Spill candidate (neighbors=7) pushed optimistically: %8 [640r,864r:0) 0@640r  weight:3.237179e-03
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %8 [640r,864r:0) 0@640r  weight:3.237179e-03
+Spill candidate (neighbors=6) pushed optimistically: %2 [160r,672r:0) 0@160r  weight:3.322368e-03
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %2 [160r,672r:0) 0@160r  weight:3.322368e-03
+Found neighbors=5 for %3 [240r,704r:0) 0@240r  weight:3.506945e-03
+Removal: %3 [240r,704r:0) 0@240r  weight:3.506945e-03
+Found neighbors=4 for %4 [320r,736r:0) 0@320r  weight:3.713235e-03
+Removal: %4 [320r,736r:0) 0@320r  weight:3.713235e-03
+Found neighbors=3 for %5 [400r,768r:0) 0@400r  weight:3.945312e-03
+Removal: %5 [400r,768r:0) 0@400r  weight:3.945312e-03
+Found neighbors=2 for %6 [480r,800r:0) 0@480r  weight:4.208333e-03
+Removal: %6 [480r,800r:0) 0@480r  weight:4.208333e-03
+Found neighbors=1 for %7 [560r,832r:0) 0@560r  weight:4.508928e-03
+Removal: %7 [560r,832r:0) 0@560r  weight:4.508928e-03
+Found neighbors=0 for %10 [80r,672r:2)[672r,704r:0)[704r,736r:1)[736r,768r:3)[768r,800r:4)[800r,832r:5)[832r,864r:6)[864r,960r:7) 0@672r 1@704r 2@80r 3@736r 4@768r 5@800r 6@832r 7@864r  weight:1.341406e-02
+Removal: %10 [80r,672r:2)[672r,704r:0)[704r,736r:1)[736r,768r:3)[768r,800r:4)[800r,832r:5)[832r,864r:6)[864r,960r:7) 0@672r 1@704r 2@80r 3@736r 4@768r 5@800r 6@832r 7@864r  weight:1.341406e-02
+Assigning to physical register EBX: %10 [80r,672r:2)[672r,704r:0)[704r,736r:1)[736r,768r:3)[768r,800r:4)[800r,832r:5)[832r,864r:6)[864r,960r:7) 0@672r 1@704r 2@80r 3@736r 4@768r 5@800r 6@832r 7@864r  weight:1.341406e-02
+Assigning to physical register EBP: %7 [560r,832r:0) 0@560r  weight:4.508928e-03
+Assigning to physical register R14D: %6 [480r,800r:0) 0@480r  weight:4.208333e-03
+Assigning to physical register R15D: %5 [400r,768r:0) 0@400r  weight:3.945312e-03
+Assigning to physical register R12D: %4 [320r,736r:0) 0@320r  weight:3.713235e-03
+Assigning to physical register R13D: %3 [240r,704r:0) 0@240r  weight:3.506945e-03
+Misspeculation in Chaitin-Briggs: spill happens for %2 [160r,672r:0) 0@160r  weight:3.322368e-03
+Spilling %2 [160r,672r:0) 0@160r  weight:3.322368e-03
+Spill candidate (neighbors=6) pushed optimistically: %8 [640r,864r:0) 0@640r  weight:3.237179e-03
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %8 [640r,864r:0) 0@640r  weight:3.237179e-03
+Found neighbors=5 for %3 [240r,704r:0) 0@240r  weight:3.506945e-03
+Removal: %3 [240r,704r:0) 0@240r  weight:3.506945e-03
+Found neighbors=4 for %4 [320r,736r:0) 0@320r  weight:3.713235e-03
+Removal: %4 [320r,736r:0) 0@320r  weight:3.713235e-03
+Found neighbors=3 for %5 [400r,768r:0) 0@400r  weight:3.945312e-03
+Removal: %5 [400r,768r:0) 0@400r  weight:3.945312e-03
+Found neighbors=2 for %6 [480r,800r:0) 0@480r  weight:4.208333e-03
+Removal: %6 [480r,800r:0) 0@480r  weight:4.208333e-03
+Found neighbors=1 for %7 [560r,832r:0) 0@560r  weight:4.508928e-03
+Removal: %7 [560r,832r:0) 0@560r  weight:4.508928e-03
+Found neighbors=0 for %10 [80r,672r:2)[672r,704r:0)[704r,736r:1)[736r,768r:3)[768r,800r:4)[800r,832r:5)[832r,864r:6)[864r,960r:7) 0@672r 1@704r 2@80r 3@736r 4@768r 5@800r 6@832r 7@864r  weight:1.341406e-02
+Removal: %10 [80r,672r:2)[672r,704r:0)[704r,736r:1)[736r,768r:3)[768r,800r:4)[800r,832r:5)[832r,864r:6)[864r,960r:7) 0@672r 1@704r 2@80r 3@736r 4@768r 5@800r 6@832r 7@864r  weight:1.341406e-02
+Assigning to physical register EBX: %10 [80r,672r:2)[672r,704r:0)[704r,736r:1)[736r,768r:3)[768r,800r:4)[800r,832r:5)[832r,864r:6)[864r,960r:7) 0@672r 1@704r 2@80r 3@736r 4@768r 5@800r 6@832r 7@864r  weight:1.341406e-02
+Assigning to physical register EBP: %7 [560r,832r:0) 0@560r  weight:4.508928e-03
+Assigning to physical register R14D: %6 [480r,800r:0) 0@480r  weight:4.208333e-03
+Assigning to physical register R15D: %5 [400r,768r:0) 0@400r  weight:3.945312e-03
+Assigning to physical register R12D: %4 [320r,736r:0) 0@320r  weight:3.713235e-03
+Assigning to physical register R13D: %3 [240r,704r:0) 0@240r  weight:3.506945e-03
+Assigning to physical register EAX: %8 [640r,864r:0) 0@640r  weight:3.237179e-03

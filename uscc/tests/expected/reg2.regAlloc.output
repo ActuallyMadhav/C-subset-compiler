@@ -1,0 +1,166 @@
+********** USCC REGISTER ALLOCATION **********
+********** Function: main
+NUM_COLORS=2
+Spill candidate (neighbors=11) pushed optimistically: %53 [176r,336B:0)[336B,1232r:2)[1232r,1424B:1) 0@176r 1@1232r 2@336B-phi  weight:5.771567e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %53 [176r,336B:0)[336B,1232r:2)[1232r,1424B:1) 0@176r 1@1232r 2@336B-phi  weight:5.771567e-02
+Spill candidate (neighbors=10) pushed optimistically: %62 [16r,336B:0)[336B,928r:2)[928r,1424B:1) 0@16r 1@928r 2@336B-phi  weight:6.921373e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %62 [16r,336B:0)[336B,928r:2)[928r,1424B:1) 0@16r 1@928r 2@336B-phi  weight:6.921373e-02
+Spill candidate (neighbors=9) pushed optimistically: %61 [32r,336B:0)[336B,896r:2)[896r,1424B:1) 0@32r 1@896r 2@336B-phi  weight:6.983240e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %61 [32r,336B:0)[336B,896r:2)[896r,1424B:1) 0@32r 1@896r 2@336B-phi  weight:6.983240e-02
+Spill candidate (neighbors=8) pushed optimistically: %67 [48r,336B:2)[336B,864r:0)[864r,1424B:1) 0@336B-phi 1@864r 2@48r  weight:7.046223e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %67 [48r,336B:2)[336B,864r:0)[864r,1424B:1) 0@336B-phi 1@864r 2@48r  weight:7.046223e-02
+Spill candidate (neighbors=7) pushed optimistically: %68 [64r,336B:2)[336B,832r:0)[832r,1424B:1) 0@336B-phi 1@832r 2@64r  weight:7.110353e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %68 [64r,336B:2)[336B,832r:0)[832r,1424B:1) 0@336B-phi 1@832r 2@64r  weight:7.110353e-02
+Spill candidate (neighbors=6) pushed optimistically: %65 [80r,336B:2)[336B,800r:0)[800r,1424B:1) 0@336B-phi 1@800r 2@80r  weight:7.175660e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %65 [80r,336B:2)[336B,800r:0)[800r,1424B:1) 0@336B-phi 1@800r 2@80r  weight:7.175660e-02
+Spill candidate (neighbors=5) pushed optimistically: %66 [96r,336B:2)[336B,768r:0)[768r,1424B:1) 0@336B-phi 1@768r 2@96r  weight:7.242178e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %66 [96r,336B:2)[336B,768r:0)[768r,1424B:1) 0@336B-phi 1@768r 2@96r  weight:7.242178e-02
+Spill candidate (neighbors=4) pushed optimistically: %64 [112r,336B:2)[336B,704r:0)[704r,1424B:1) 0@336B-phi 1@704r 2@112r  weight:7.309941e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %64 [112r,336B:2)[336B,704r:0)[704r,1424B:1) 0@336B-phi 1@704r 2@112r  weight:7.309941e-02
+Spill candidate (neighbors=3) pushed optimistically: %63 [128r,336B:2)[336B,736r:0)[736r,1424B:1) 0@336B-phi 1@736r 2@128r  weight:7.378985e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %63 [128r,336B:2)[336B,736r:0)[736r,1424B:1) 0@336B-phi 1@736r 2@128r  weight:7.378985e-02
+Found neighbors=1 for %38 [976r,1056r:0) 0@976r  weight:1.291667e-01
+Removal: %38 [976r,1056r:0) 0@976r  weight:1.291667e-01
+Found neighbors=1 for %40 [1024r,1056r:0)[1056r,1168r:1) 0@1024r 1@1056r  weight:2.279412e-01
+Removal: %40 [1024r,1056r:0)[1056r,1168r:1) 0@1024r 1@1056r  weight:2.279412e-01
+Found neighbors=0 for %54 [192r,336B:0)[336B,624r:2)[1104r,1136r:5)[1136r,1168r:3)[1168r,1200r:4)[1200r,1424B:1)[1424B,1520r:2) 0@192r 1@1200r 2@336B-phi 3@1136r 4@1168r 5@1104r  weight:2.023237e-01
+Removal: %54 [192r,336B:0)[336B,624r:2)[1104r,1136r:5)[1136r,1168r:3)[1168r,1200r:4)[1200r,1424B:1)[1424B,1520r:2) 0@192r 1@1200r 2@336B-phi 3@1136r 4@1168r 5@1104r  weight:2.023237e-01
+Assigning to physical register ESI: %54 [192r,336B:0)[336B,624r:2)[1104r,1136r:5)[1136r,1168r:3)[1168r,1200r:4)[1200r,1424B:1)[1424B,1520r:2) 0@192r 1@1200r 2@336B-phi 3@1136r 4@1168r 5@1104r  weight:2.023237e-01
+Assigning to physical register EAX: %40 [1024r,1056r:0)[1056r,1168r:1) 0@1024r 1@1056r  weight:2.279412e-01
+Assigning to physical register ECX: %38 [976r,1056r:0) 0@976r  weight:1.291667e-01
+Assigning to physical register RBX: %63 [128r,336B:2)[336B,736r:0)[736r,1424B:1) 0@336B-phi 1@736r 2@128r  weight:7.378985e-02
+Assigning to physical register R14: %64 [112r,336B:2)[336B,704r:0)[704r,1424B:1) 0@336B-phi 1@704r 2@112r  weight:7.309941e-02
+Assigning to physical register R15: %66 [96r,336B:2)[336B,768r:0)[768r,1424B:1) 0@336B-phi 1@768r 2@96r  weight:7.242178e-02
+Assigning to physical register R12: %65 [80r,336B:2)[336B,800r:0)[800r,1424B:1) 0@336B-phi 1@800r 2@80r  weight:7.175660e-02
+Assigning to physical register R13: %68 [64r,336B:2)[336B,832r:0)[832r,1424B:1) 0@336B-phi 1@832r 2@64r  weight:7.110353e-02
+Assigning to physical register RBP: %67 [48r,336B:2)[336B,864r:0)[864r,1424B:1) 0@336B-phi 1@864r 2@48r  weight:7.046223e-02
+Misspeculation in Chaitin-Briggs: spill happens for %61 [32r,336B:0)[336B,896r:2)[896r,1424B:1) 0@32r 1@896r 2@336B-phi  weight:6.983240e-02
+Spilling %61 [32r,336B:0)[336B,896r:2)[896r,1424B:1) 0@32r 1@896r 2@336B-phi  weight:6.983240e-02
+Spill candidate (neighbors=10) pushed optimistically: %53 [176r,336B:0)[336B,1232r:2)[1232r,1424B:1) 0@176r 1@1232r 2@336B-phi  weight:5.771567e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %53 [176r,336B:0)[336B,1232r:2)[1232r,1424B:1) 0@176r 1@1232r 2@336B-phi  weight:5.771567e-02
+Spill candidate (neighbors=9) pushed optimistically: %62 [16r,336B:0)[336B,928r:2)[928r,1424B:1) 0@16r 1@928r 2@336B-phi  weight:6.921373e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %62 [16r,336B:0)[336B,928r:2)[928r,1424B:1) 0@16r 1@928r 2@336B-phi  weight:6.921373e-02
+Spill candidate (neighbors=8) pushed optimistically: %67 [48r,336B:2)[336B,864r:0)[864r,1424B:1) 0@336B-phi 1@864r 2@48r  weight:7.046223e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %67 [48r,336B:2)[336B,864r:0)[864r,1424B:1) 0@336B-phi 1@864r 2@48r  weight:7.046223e-02
+Spill candidate (neighbors=7) pushed optimistically: %68 [64r,336B:2)[336B,832r:0)[832r,1424B:1) 0@336B-phi 1@832r 2@64r  weight:7.110353e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %68 [64r,336B:2)[336B,832r:0)[832r,1424B:1) 0@336B-phi 1@832r 2@64r  weight:7.110353e-02
+Spill candidate (neighbors=6) pushed optimistically: %65 [80r,336B:2)[336B,800r:0)[800r,1424B:1) 0@336B-phi 1@800r 2@80r  weight:7.175660e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %65 [80r,336B:2)[336B,800r:0)[800r,1424B:1) 0@336B-phi 1@800r 2@80r  weight:7.175660e-02
+Spill candidate (neighbors=5) pushed optimistically: %66 [96r,336B:2)[336B,768r:0)[768r,1424B:1) 0@336B-phi 1@768r 2@96r  weight:7.242178e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %66 [96r,336B:2)[336B,768r:0)[768r,1424B:1) 0@336B-phi 1@768r 2@96r  weight:7.242178e-02
+Spill candidate (neighbors=4) pushed optimistically: %64 [112r,336B:2)[336B,704r:0)[704r,1424B:1) 0@336B-phi 1@704r 2@112r  weight:7.309941e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %64 [112r,336B:2)[336B,704r:0)[704r,1424B:1) 0@336B-phi 1@704r 2@112r  weight:7.309941e-02
+Spill candidate (neighbors=3) pushed optimistically: %63 [128r,336B:2)[336B,736r:0)[736r,1424B:1) 0@336B-phi 1@736r 2@128r  weight:7.378985e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %63 [128r,336B:2)[336B,736r:0)[736r,1424B:1) 0@336B-phi 1@736r 2@128r  weight:7.378985e-02
+Found neighbors=1 for %38 [976r,1056r:0) 0@976r  weight:1.291667e-01
+Removal: %38 [976r,1056r:0) 0@976r  weight:1.291667e-01
+Found neighbors=1 for %40 [1024r,1056r:0)[1056r,1168r:1) 0@1024r 1@1056r  weight:2.279412e-01
+Removal: %40 [1024r,1056r:0)[1056r,1168r:1) 0@1024r 1@1056r  weight:2.279412e-01
+Found neighbors=0 for %54 [192r,336B:0)[336B,624r:2)[1104r,1136r:5)[1136r,1168r:3)[1168r,1200r:4)[1200r,1424B:1)[1424B,1520r:2) 0@192r 1@1200r 2@336B-phi 3@1136r 4@1168r 5@1104r  weight:2.023237e-01
+Removal: %54 [192r,336B:0)[336B,624r:2)[1104r,1136r:5)[1136r,1168r:3)[1168r,1200r:4)[1200r,1424B:1)[1424B,1520r:2) 0@192r 1@1200r 2@336B-phi 3@1136r 4@1168r 5@1104r  weight:2.023237e-01
+Assigning to physical register ESI: %54 [192r,336B:0)[336B,624r:2)[1104r,1136r:5)[1136r,1168r:3)[1168r,1200r:4)[1200r,1424B:1)[1424B,1520r:2) 0@192r 1@1200r 2@336B-phi 3@1136r 4@1168r 5@1104r  weight:2.023237e-01
+Assigning to physical register EAX: %40 [1024r,1056r:0)[1056r,1168r:1) 0@1024r 1@1056r  weight:2.279412e-01
+Assigning to physical register ECX: %38 [976r,1056r:0) 0@976r  weight:1.291667e-01
+Assigning to physical register RBX: %63 [128r,336B:2)[336B,736r:0)[736r,1424B:1) 0@336B-phi 1@736r 2@128r  weight:7.378985e-02
+Assigning to physical register R14: %64 [112r,336B:2)[336B,704r:0)[704r,1424B:1) 0@336B-phi 1@704r 2@112r  weight:7.309941e-02
+Assigning to physical register R15: %66 [96r,336B:2)[336B,768r:0)[768r,1424B:1) 0@336B-phi 1@768r 2@96r  weight:7.242178e-02
+Assigning to physical register R12: %65 [80r,336B:2)[336B,800r:0)[800r,1424B:1) 0@336B-phi 1@800r 2@80r  weight:7.175660e-02
+Assigning to physical register R13: %68 [64r,336B:2)[336B,832r:0)[832r,1424B:1) 0@336B-phi 1@832r 2@64r  weight:7.110353e-02
+Assigning to physical register RBP: %67 [48r,336B:2)[336B,864r:0)[864r,1424B:1) 0@336B-phi 1@864r 2@48r  weight:7.046223e-02
+Misspeculation in Chaitin-Briggs: spill happens for %62 [16r,336B:0)[336B,928r:2)[928r,1424B:1) 0@16r 1@928r 2@336B-phi  weight:6.921373e-02
+Spilling %62 [16r,336B:0)[336B,928r:2)[928r,1424B:1) 0@16r 1@928r 2@336B-phi  weight:6.921373e-02
+add new interval for spilling to the IG: %69 [872r,896r:0) 0@872r  weight:INF
+Spill candidate (neighbors=10) pushed optimistically: %53 [176r,336B:0)[336B,1232r:2)[1232r,1424B:1) 0@176r 1@1232r 2@336B-phi  weight:5.771567e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %53 [176r,336B:0)[336B,1232r:2)[1232r,1424B:1) 0@176r 1@1232r 2@336B-phi  weight:5.771567e-02
+Spill candidate (neighbors=9) pushed optimistically: %67 [48r,336B:2)[336B,864r:0)[864r,1424B:1) 0@336B-phi 1@864r 2@48r  weight:7.046223e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %67 [48r,336B:2)[336B,864r:0)[864r,1424B:1) 0@336B-phi 1@864r 2@48r  weight:7.046223e-02
+Spill candidate (neighbors=8) pushed optimistically: %68 [64r,336B:2)[336B,832r:0)[832r,1424B:1) 0@336B-phi 1@832r 2@64r  weight:7.110353e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %68 [64r,336B:2)[336B,832r:0)[832r,1424B:1) 0@336B-phi 1@832r 2@64r  weight:7.110353e-02
+Spill candidate (neighbors=7) pushed optimistically: %65 [80r,336B:2)[336B,800r:0)[800r,1424B:1) 0@336B-phi 1@800r 2@80r  weight:7.175660e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %65 [80r,336B:2)[336B,800r:0)[800r,1424B:1) 0@336B-phi 1@800r 2@80r  weight:7.175660e-02
+Spill candidate (neighbors=6) pushed optimistically: %66 [96r,336B:2)[336B,768r:0)[768r,1424B:1) 0@336B-phi 1@768r 2@96r  weight:7.242178e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %66 [96r,336B:2)[336B,768r:0)[768r,1424B:1) 0@336B-phi 1@768r 2@96r  weight:7.242178e-02
+Spill candidate (neighbors=5) pushed optimistically: %64 [112r,336B:2)[336B,704r:0)[704r,1424B:1) 0@336B-phi 1@704r 2@112r  weight:7.309941e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %64 [112r,336B:2)[336B,704r:0)[704r,1424B:1) 0@336B-phi 1@704r 2@112r  weight:7.309941e-02
+Found neighbors=1 for %69 [872r,896r:0) 0@872r  weight:INF
+Removal: %69 [872r,896r:0) 0@872r  weight:INF
+Spill candidate (neighbors=3) pushed optimistically: %63 [128r,336B:2)[336B,736r:0)[736r,1424B:1) 0@336B-phi 1@736r 2@128r  weight:7.378985e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %63 [128r,336B:2)[336B,736r:0)[736r,1424B:1) 0@336B-phi 1@736r 2@128r  weight:7.378985e-02
+Found neighbors=1 for %38 [976r,1056r:0) 0@976r  weight:1.291667e-01
+Removal: %38 [976r,1056r:0) 0@976r  weight:1.291667e-01
+Found neighbors=1 for %40 [1024r,1056r:0)[1056r,1168r:1) 0@1024r 1@1056r  weight:2.279412e-01
+Removal: %40 [1024r,1056r:0)[1056r,1168r:1) 0@1024r 1@1056r  weight:2.279412e-01
+Found neighbors=0 for %54 [192r,336B:0)[336B,624r:2)[1104r,1136r:5)[1136r,1168r:3)[1168r,1200r:4)[1200r,1424B:1)[1424B,1520r:2) 0@192r 1@1200r 2@336B-phi 3@1136r 4@1168r 5@1104r  weight:2.023237e-01
+Removal: %54 [192r,336B:0)[336B,624r:2)[1104r,1136r:5)[1136r,1168r:3)[1168r,1200r:4)[1200r,1424B:1)[1424B,1520r:2) 0@192r 1@1200r 2@336B-phi 3@1136r 4@1168r 5@1104r  weight:2.023237e-01
+Assigning to physical register ESI: %54 [192r,336B:0)[336B,624r:2)[1104r,1136r:5)[1136r,1168r:3)[1168r,1200r:4)[1200r,1424B:1)[1424B,1520r:2) 0@192r 1@1200r 2@336B-phi 3@1136r 4@1168r 5@1104r  weight:2.023237e-01
+Assigning to physical register EAX: %40 [1024r,1056r:0)[1056r,1168r:1) 0@1024r 1@1056r  weight:2.279412e-01
+Assigning to physical register ECX: %38 [976r,1056r:0) 0@976r  weight:1.291667e-01
+Assigning to physical register RBX: %63 [128r,336B:2)[336B,736r:0)[736r,1424B:1) 0@336B-phi 1@736r 2@128r  weight:7.378985e-02
+Assigning to physical register EAX: %69 [872r,896r:0) 0@872r  weight:INF
+Assigning to physical register R14: %64 [112r,336B:2)[336B,704r:0)[704r,1424B:1) 0@336B-phi 1@704r 2@112r  weight:7.309941e-02
+Assigning to physical register R15: %66 [96r,336B:2)[336B,768r:0)[768r,1424B:1) 0@336B-phi 1@768r 2@96r  weight:7.242178e-02
+Assigning to physical register R12: %65 [80r,336B:2)[336B,800r:0)[800r,1424B:1) 0@336B-phi 1@800r 2@80r  weight:7.175660e-02
+Assigning to physical register R13: %68 [64r,336B:2)[336B,832r:0)[832r,1424B:1) 0@336B-phi 1@832r 2@64r  weight:7.110353e-02
+Assigning to physical register RBP: %67 [48r,336B:2)[336B,864r:0)[864r,1424B:1) 0@336B-phi 1@864r 2@48r  weight:7.046223e-02
+Misspeculation in Chaitin-Briggs: spill happens for %53 [176r,336B:0)[336B,1232r:2)[1232r,1424B:1) 0@176r 1@1232r 2@336B-phi  weight:5.771567e-02
+Spilling %53 [176r,336B:0)[336B,1232r:2)[1232r,1424B:1) 0@176r 1@1232r 2@336B-phi  weight:5.771567e-02
+Spill candidate (neighbors=9) pushed optimistically: %67 [48r,336B:2)[336B,864r:0)[864r,1424B:1) 0@336B-phi 1@864r 2@48r  weight:7.046223e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %67 [48r,336B:2)[336B,864r:0)[864r,1424B:1) 0@336B-phi 1@864r 2@48r  weight:7.046223e-02
+Spill candidate (neighbors=8) pushed optimistically: %68 [64r,336B:2)[336B,832r:0)[832r,1424B:1) 0@336B-phi 1@832r 2@64r  weight:7.110353e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %68 [64r,336B:2)[336B,832r:0)[832r,1424B:1) 0@336B-phi 1@832r 2@64r  weight:7.110353e-02
+Spill candidate (neighbors=7) pushed optimistically: %65 [80r,336B:2)[336B,800r:0)[800r,1424B:1) 0@336B-phi 1@800r 2@80r  weight:7.175660e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %65 [80r,336B:2)[336B,800r:0)[800r,1424B:1) 0@336B-phi 1@800r 2@80r  weight:7.175660e-02
+Spill candidate (neighbors=6) pushed optimistically: %66 [96r,336B:2)[336B,768r:0)[768r,1424B:1) 0@336B-phi 1@768r 2@96r  weight:7.242178e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %66 [96r,336B:2)[336B,768r:0)[768r,1424B:1) 0@336B-phi 1@768r 2@96r  weight:7.242178e-02
+Spill candidate (neighbors=5) pushed optimistically: %64 [112r,336B:2)[336B,704r:0)[704r,1424B:1) 0@336B-phi 1@704r 2@112r  weight:7.309941e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %64 [112r,336B:2)[336B,704r:0)[704r,1424B:1) 0@336B-phi 1@704r 2@112r  weight:7.309941e-02
+Found neighbors=1 for %69 [872r,896r:0) 0@872r  weight:INF
+Removal: %69 [872r,896r:0) 0@872r  weight:INF
+Spill candidate (neighbors=3) pushed optimistically: %63 [128r,336B:2)[336B,736r:0)[736r,1424B:1) 0@336B-phi 1@736r 2@128r  weight:7.378985e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %63 [128r,336B:2)[336B,736r:0)[736r,1424B:1) 0@336B-phi 1@736r 2@128r  weight:7.378985e-02
+Found neighbors=1 for %38 [976r,1056r:0) 0@976r  weight:1.291667e-01
+Removal: %38 [976r,1056r:0) 0@976r  weight:1.291667e-01
+Found neighbors=1 for %40 [1024r,1056r:0)[1056r,1168r:1) 0@1024r 1@1056r  weight:2.279412e-01
+Removal: %40 [1024r,1056r:0)[1056r,1168r:1) 0@1024r 1@1056r  weight:2.279412e-01
+Found neighbors=0 for %54 [192r,336B:0)[336B,624r:2)[1104r,1136r:5)[1136r,1168r:3)[1168r,1200r:4)[1200r,1424B:1)[1424B,1520r:2) 0@192r 1@1200r 2@336B-phi 3@1136r 4@1168r 5@1104r  weight:2.023237e-01
+Removal: %54 [192r,336B:0)[336B,624r:2)[1104r,1136r:5)[1136r,1168r:3)[1168r,1200r:4)[1200r,1424B:1)[1424B,1520r:2) 0@192r 1@1200r 2@336B-phi 3@1136r 4@1168r 5@1104r  weight:2.023237e-01
+Assigning to physical register ESI: %54 [192r,336B:0)[336B,624r:2)[1104r,1136r:5)[1136r,1168r:3)[1168r,1200r:4)[1200r,1424B:1)[1424B,1520r:2) 0@192r 1@1200r 2@336B-phi 3@1136r 4@1168r 5@1104r  weight:2.023237e-01
+Assigning to physical register EAX: %40 [1024r,1056r:0)[1056r,1168r:1) 0@1024r 1@1056r  weight:2.279412e-01
+Assigning to physical register ECX: %38 [976r,1056r:0) 0@976r  weight:1.291667e-01
+Assigning to physical register RBX: %63 [128r,336B:2)[336B,736r:0)[736r,1424B:1) 0@336B-phi 1@736r 2@128r  weight:7.378985e-02
+Assigning to physical register EAX: %69 [872r,896r:0) 0@872r  weight:INF
+Assigning to physical register R14: %64 [112r,336B:2)[336B,704r:0)[704r,1424B:1) 0@336B-phi 1@704r 2@112r  weight:7.309941e-02
+Assigning to physical register R15: %66 [96r,336B:2)[336B,768r:0)[768r,1424B:1) 0@336B-phi 1@768r 2@96r  weight:7.242178e-02
+Assigning to physical register R12: %65 [80r,336B:2)[336B,800r:0)[800r,1424B:1) 0@336B-phi 1@800r 2@80r  weight:7.175660e-02
+Assigning to physical register R13: %68 [64r,336B:2)[336B,832r:0)[832r,1424B:1) 0@336B-phi 1@832r 2@64r  weight:7.110353e-02
+Assigning to physical register RBP: %67 [48r,336B:2)[336B,864r:0)[864r,1424B:1) 0@336B-phi 1@864r 2@48r  weight:7.046223e-02

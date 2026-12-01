@@ -1,0 +1,22 @@
+// reg3.usc
+// Register allocation test with a six-argument function called in a for loop
+
+int combine(int a, int b, int c, int d, int e, int f) {
+    int left = a * b + c;
+    int right = d * e + f;
+    return left - right;
+}
+
+int main() {
+    int i;
+    int total = 0;
+    int step = 3;
+
+    for (i = 0; i < 4; ++i) {
+        total = total + combine(i, step, total, step, i, 1);
+        step = step + i;
+    }
+
+    printf("%d\n", total);
+    return 0;
+}

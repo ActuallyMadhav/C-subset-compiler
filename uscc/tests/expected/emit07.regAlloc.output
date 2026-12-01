@@ -1,0 +1,15 @@
+********** USCC REGISTER ALLOCATION **********
+********** Function: main
+NUM_COLORS=2
+Found neighbors=1 for %1 [160r,192B:2)[192B,400r:0)[400r,464B:1)[688B,976B:1) 0@192B-phi 1@400r 2@160r  weight:1.285455e-01
+Removal: %1 [160r,192B:2)[192B,400r:0)[400r,464B:1)[688B,976B:1) 0@192B-phi 1@400r 2@160r  weight:1.285455e-01
+Found neighbors=0 for %9 [480r,496r:0) 0@480r  weight:INF
+Removal: %9 [480r,496r:0) 0@480r  weight:INF
+Found neighbors=0 for %10 [496r,592r:0) 0@496r  weight:4.072580e-03
+Removal: %10 [496r,592r:0) 0@496r  weight:4.072580e-03
+Found neighbors=0 for %26 [416r,464B:0)[688B,752B:2)[800B,928r:2)[928r,976B:1) 0@416r 1@928r 2@688B-phi  weight:5.750816e+00
+Removal: %26 [416r,464B:0)[688B,752B:2)[800B,928r:2)[928r,976B:1) 0@416r 1@928r 2@688B-phi  weight:5.750816e+00
+Assigning to physical register EBX: %26 [416r,464B:0)[688B,752B:2)[800B,928r:2)[928r,976B:1) 0@416r 1@928r 2@688B-phi  weight:5.750816e+00
+Assigning to physical register ESI: %10 [496r,592r:0) 0@496r  weight:4.072580e-03
+Assigning to physical register AL: %9 [480r,496r:0) 0@480r  weight:INF
+Assigning to physical register EBP: %1 [160r,192B:2)[192B,400r:0)[400r,464B:1)[688B,976B:1) 0@192B-phi 1@400r 2@160r  weight:1.285455e-01

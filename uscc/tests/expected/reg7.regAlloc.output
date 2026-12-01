@@ -1,0 +1,36 @@
+********** USCC REGISTER ALLOCATION **********
+********** Function: fact
+NUM_COLORS=5
+Found neighbors=1 for %2 [160r,192r:0) 0@160r  weight:2.337963e-03
+Removal: %2 [160r,192r:0) 0@160r  weight:2.337963e-03
+Found neighbors=1 for %4 [240r,272r:0)[272r,288r:1) 0@240r 1@272r  weight:INF
+Removal: %4 [240r,272r:0)[272r,288r:1) 0@240r 1@272r  weight:INF
+Found neighbors=0 for %6 [16r,80B:0)[128B,272r:0) 0@16r  weight:4.983553e-03
+Removal: %6 [16r,80B:0)[128B,272r:0) 0@16r  weight:4.983553e-03
+Assigning to physical register RBX: %6 [16r,80B:0)[128B,272r:0) 0@16r  weight:4.983553e-03
+Assigning to physical register EAX: %4 [240r,272r:0)[272r,288r:1) 0@240r 1@272r  weight:INF
+Assigning to physical register EDI: %2 [160r,192r:0) 0@160r  weight:2.337963e-03
+********** USCC REGISTER ALLOCATION **********
+********** Function: main
+NUM_COLORS=5
+Found neighbors=2 for %1 [176r,304r:0) 0@176r  weight:1.778977e-01
+Removal: %1 [176r,304r:0) 0@176r  weight:1.778977e-01
+Found neighbors=2 for %5 [584r,656r:0) 0@584r  weight:1.990042e-01
+Removal: %5 [584r,656r:0) 0@584r  weight:1.990042e-01
+Found neighbors=2 for %19 [576r,608r:0)[608r,640r:1) 0@576r 1@608r  weight:2.672414e-01
+Removal: %19 [576r,608r:0)[608r,640r:1) 0@576r 1@608r  weight:2.672414e-01
+Found neighbors=1 for %21 [272r,288r:0) 0@272r  weight:INF
+Removal: %21 [272r,288r:0) 0@272r  weight:INF
+Found neighbors=0 for %22 [16r,64B:0)[64B,288r:2)[304r,336B:1) 0@16r 1@304r 2@64B-phi  weight:1.812821e-01
+Removal: %22 [16r,64B:0)[64B,288r:2)[304r,336B:1) 0@16r 1@304r 2@64B-phi  weight:1.812821e-01
+Found neighbors=1 for %23 [352r,416B:0)[416B,584r:2)[656r,704B:1) 0@352r 1@656r 2@416B-phi  weight:1.876991e-01
+Removal: %23 [352r,416B:0)[416B,584r:2)[656r,704B:1) 0@352r 1@656r 2@416B-phi  weight:1.876991e-01
+Found neighbors=0 for %24 [400r,416B:0)[416B,640r:2)[640r,704B:1)[704B,800r:2) 0@400r 1@640r 2@416B-phi  weight:8.080000e-02
+Removal: %24 [400r,416B:0)[416B,640r:2)[640r,704B:1)[704B,800r:2) 0@400r 1@640r 2@416B-phi  weight:8.080000e-02
+Assigning to physical register ESI: %24 [400r,416B:0)[416B,640r:2)[640r,704B:1)[704B,800r:2) 0@400r 1@640r 2@416B-phi  weight:8.080000e-02
+Assigning to physical register RAX: %23 [352r,416B:0)[416B,584r:2)[656r,704B:1) 0@352r 1@656r 2@416B-phi  weight:1.876991e-01
+Assigning to physical register RBX: %22 [16r,64B:0)[64B,288r:2)[304r,336B:1) 0@16r 1@304r 2@64B-phi  weight:1.812821e-01
+Assigning to physical register EAX: %21 [272r,288r:0) 0@272r  weight:INF
+Assigning to physical register ECX: %19 [576r,608r:0)[608r,640r:1) 0@576r 1@608r  weight:2.672414e-01
+Assigning to physical register RAX: %5 [584r,656r:0) 0@584r  weight:1.990042e-01
+Assigning to physical register R14: %1 [176r,304r:0) 0@176r  weight:1.778977e-01

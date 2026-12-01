@@ -1,0 +1,93 @@
+********** USCC REGISTER ALLOCATION **********
+********** Function: partition
+NUM_COLORS=4
+Found neighbors=3 for %10 [16r,80r:0) 0@16r  weight:4.353448e-03
+Removal: %10 [16r,80r:0) 0@16r  weight:4.353448e-03
+Spill candidate (neighbors=4) pushed optimistically: %18 [496r,544r:0) 0@496r  weight:4.464286e-03
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %18 [496r,544r:0) 0@496r  weight:4.464286e-03
+Found neighbors=3 for %17 [480r,576r:0) 0@480r  weight:8.145161e-03
+Removal: %17 [480r,576r:0) 0@480r  weight:8.145161e-03
+Found neighbors=2 for %20 [512r,528r:0) 0@512r  weight:INF
+Removal: %20 [512r,528r:0) 0@512r  weight:INF
+Spill candidate (neighbors=11) pushed optimistically: %13 [128r,544r:0)[608B,864B:0) 0@128r  weight:4.664179e-03
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %13 [128r,544r:0)[608B,864B:0) 0@128r  weight:4.664179e-03
+Spill candidate (neighbors=5) pushed optimistically: %11 [80r,160r:0) 0@80r  weight:6.250000e-03
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %11 [80r,160r:0) 0@80r  weight:6.250000e-03
+Spill candidate (neighbors=9) pushed optimistically: %9 [32r,464B:0)[608B,864B:0) 0@32r  weight:3.162063e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %9 [32r,464B:0)[608B,864B:0) 0@32r  weight:3.162063e-02
+Found neighbors=3 for %14 [144r,160r:0) 0@144r  weight:INF
+Removal: %14 [144r,160r:0) 0@144r  weight:INF
+Spill candidate (neighbors=7) pushed optimistically: %0 [96r,464B:0)[608B,864B:0) 0@96r  weight:3.228963e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %0 [96r,464B:0)[608B,864B:0) 0@96r  weight:3.228963e-02
+Found neighbors=3 for %21 [368r,384r:0) 0@368r  weight:INF
+Removal: %21 [368r,384r:0) 0@368r  weight:INF
+Spill candidate (neighbors=5) pushed optimistically: %3 [48r,240B:1)[240B,480r:0)[608B,720r:0)[720r,752B:3)[752B,864B:2) 0@240B-phi 1@48r 2@752B-phi 3@720r  weight:4.595128e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %3 [48r,240B:1)[240B,480r:0)[608B,720r:0)[720r,752B:3)[752B,864B:2) 0@240B-phi 1@48r 2@752B-phi 3@720r  weight:4.595128e-02
+Spill candidate (neighbors=4) pushed optimistically: %23 [624r,688r:0) 0@624r  weight:6.681035e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %23 [624r,688r:0) 0@624r  weight:6.681035e-02
+Found neighbors=3 for %7 [64r,544r:0)[608B,864B:0) 0@64r  weight:9.068662e-02
+Removal: %7 [64r,544r:0)[608B,864B:0) 0@64r  weight:9.068662e-02
+Found neighbors=2 for %24 [640r,688r:0) 0@640r  weight:1.037946e-01
+Removal: %24 [640r,688r:0) 0@640r  weight:1.037946e-01
+Found neighbors=1 for %25 [656r,672r:0) 0@656r  weight:INF
+Removal: %25 [656r,672r:0) 0@656r  weight:INF
+Found neighbors=0 for %27 [192r,240B:0)[240B,464B:2)[608B,800r:2)[800r,864B:1) 0@192r 1@800r 2@240B-phi  weight:1.695464e-01
+Removal: %27 [192r,240B:0)[240B,464B:2)[608B,800r:2)[800r,864B:1) 0@192r 1@800r 2@240B-phi  weight:1.695464e-01
+Assigning to physical register RAX: %27 [192r,240B:0)[240B,464B:2)[608B,800r:2)[800r,864B:1) 0@192r 1@800r 2@240B-phi  weight:1.695464e-01
+Assigning to physical register CL: %25 [656r,672r:0) 0@656r  weight:INF
+Assigning to physical register RDX: %24 [640r,688r:0) 0@640r  weight:1.037946e-01
+Assigning to physical register RDI: %7 [64r,544r:0)[608B,864B:0) 0@64r  weight:9.068662e-02
+Assigning to physical register SIL: %23 [624r,688r:0) 0@624r  weight:6.681035e-02
+Assigning to physical register R8D: %3 [48r,240B:1)[240B,480r:0)[608B,720r:0)[720r,752B:3)[752B,864B:2) 0@240B-phi 1@48r 2@752B-phi 3@720r  weight:4.595128e-02
+Assigning to physical register ECX: %21 [368r,384r:0) 0@368r  weight:INF
+Assigning to physical register R9D: %0 [96r,464B:0)[608B,864B:0) 0@96r  weight:3.228963e-02
+Assigning to physical register AL: %14 [144r,160r:0) 0@144r  weight:INF
+Assigning to physical register R10D: %9 [32r,464B:0)[608B,864B:0) 0@32r  weight:3.162063e-02
+Assigning to physical register RCX: %11 [80r,160r:0) 0@80r  weight:6.250000e-03
+Assigning to physical register R11: %13 [128r,544r:0)[608B,864B:0) 0@128r  weight:4.664179e-03
+Assigning to physical register AL: %20 [512r,528r:0) 0@512r  weight:INF
+Assigning to physical register RCX: %17 [480r,576r:0) 0@480r  weight:8.145161e-03
+Assigning to physical register DL: %18 [496r,544r:0) 0@496r  weight:4.464286e-03
+Assigning to physical register ECX: %10 [16r,80r:0) 0@16r  weight:4.353448e-03
+********** USCC REGISTER ALLOCATION **********
+********** Function: quicksort
+NUM_COLORS=4
+Spill candidate (neighbors=4) pushed optimistically: %10 [416r,480r:0) 0@416r  weight:2.176724e-03
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %10 [416r,480r:0) 0@416r  weight:2.176724e-03
+Found neighbors=3 for %12 [384r,544r:0)[544r,592r:1) 0@384r 1@544r  weight:4.152961e-03
+Removal: %12 [384r,544r:0)[544r,592r:1) 0@384r 1@544r  weight:4.152961e-03
+Spill candidate (neighbors=4) pushed optimistically: %0 [48r,576r:0) 0@48r  weight:2.720905e-03
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %0 [48r,576r:0) 0@48r  weight:2.720905e-03
+Found neighbors=3 for %1 [32r,464r:0) 0@32r  weight:4.248798e-03
+Removal: %1 [32r,464r:0) 0@32r  weight:4.248798e-03
+Found neighbors=2 for %2 [16r,608r:0) 0@16r  weight:3.054435e-03
+Removal: %2 [16r,608r:0) 0@16r  weight:3.054435e-03
+Found neighbors=1 for %3 [64r,80r:0)[80r,192r:1) 0@64r 1@80r  weight:7.651515e-03
+Removal: %3 [64r,80r:0)[80r,192r:1) 0@64r 1@80r  weight:7.651515e-03
+Found neighbors=0 for %6 [144r,160r:2)[160r,192r:0)[192r,224r:1)[224r,256r:3)[256r,336r:4) 0@160r 1@192r 2@144r 3@224r 4@256r  weight:8.530405e-03
+Removal: %6 [144r,160r:2)[160r,192r:0)[192r,224r:1)[224r,256r:3)[256r,336r:4) 0@160r 1@192r 2@144r 3@224r 4@256r  weight:8.530405e-03
+Assigning to physical register ECX: %6 [144r,160r:2)[160r,192r:0)[192r,224r:1)[224r,256r:3)[256r,336r:4) 0@160r 1@192r 2@144r 3@224r 4@256r  weight:8.530405e-03
+Assigning to physical register EAX: %3 [64r,80r:0)[80r,192r:1) 0@64r 1@80r  weight:7.651515e-03
+Assigning to physical register EBX: %2 [16r,608r:0) 0@16r  weight:3.054435e-03
+Assigning to physical register EBP: %1 [32r,464r:0) 0@32r  weight:4.248798e-03
+Assigning to physical register R14: %0 [48r,576r:0) 0@48r  weight:2.720905e-03
+Assigning to physical register R15: %12 [384r,544r:0)[544r,592r:1) 0@384r 1@544r  weight:4.152961e-03
+Assigning to physical register EDX: %10 [416r,480r:0) 0@416r  weight:2.176724e-03
+********** USCC REGISTER ALLOCATION **********
+********** Function: main
+NUM_COLORS=4
+Found neighbors=0 for %0 [16r,32r:0) 0@16r  weight:INF
+Removal: %0 [16r,32r:0) 0@16r  weight:INF
+Found neighbors=0 for %1 [80r,256r:0) 0@80r  weight:2.630208e-03
+Removal: %1 [80r,256r:0) 0@80r  weight:2.630208e-03
+Assigning to physical register RBX: %1 [80r,256r:0) 0@80r  weight:2.630208e-03
+Assigning to physical register YMM0: %0 [16r,32r:0) 0@16r  weight:INF

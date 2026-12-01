@@ -1,0 +1,20 @@
+********** USCC REGISTER ALLOCATION **********
+********** Function: main
+NUM_COLORS=3
+Spill candidate (neighbors=4) pushed optimistically: %47 [64r,96B:0)[96B,560r:1)[672B,944r:1)[944r,1104B:2)[1104B,1552B:1) 0@64r 1@96B-phi 2@944r  weight:9.952139e-03
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %47 [64r,96B:0)[96B,560r:1)[672B,944r:1)[944r,1104B:2)[1104B,1552B:1) 0@64r 1@96B-phi 2@944r  weight:9.952139e-03
+Spill candidate (neighbors=3) pushed optimistically: %25 [16r,96B:1)[96B,544r:0)[672B,720r:0)[720r,880B:3)[880B,1168r:0)[1168r,1328B:2)[1328B,1552B:0) 0@96B-phi 1@16r 2@1168r 3@720r  weight:1.843473e-02
+Note: This node would have been spilled in Chaitin, but is pushed to stack optimistically.
+Removal: %25 [16r,96B:1)[96B,544r:0)[672B,720r:0)[720r,880B:3)[880B,1168r:0)[1168r,1328B:2)[1328B,1552B:0) 0@96B-phi 1@16r 2@1168r 3@720r  weight:1.843473e-02
+Found neighbors=2 for %4 [320r,448B:0)[880B,912r:0)[912r,944r:1)[1104B,1136r:0)[1136r,1168r:2)[1328B,1392r:0) 0@320r 1@912r 2@1136r  weight:1.070442e-01
+Removal: %4 [320r,448B:0)[880B,912r:0)[912r,944r:1)[1104B,1136r:0)[1136r,1168r:2)[1328B,1392r:0) 0@320r 1@912r 2@1136r  weight:1.070442e-01
+Found neighbors=1 for %23 [32r,96B:1)[96B,448B:0)[672B,752r:0)[752r,880B:4)[880B,976r:0)[976r,1104B:3)[1104B,1200r:0)[1200r,1328B:2)[1328B,1424r:0)[1424r,1552B:5) 0@96B-phi 1@32r 2@1200r 3@976r 4@752r 5@1424r  weight:1.292798e-01
+Removal: %23 [32r,96B:1)[96B,448B:0)[672B,752r:0)[752r,880B:4)[880B,976r:0)[976r,1104B:3)[1104B,1200r:0)[1200r,1328B:2)[1328B,1424r:0)[1424r,1552B:5) 0@96B-phi 1@32r 2@1200r 3@976r 4@752r 5@1424r  weight:1.292798e-01
+Found neighbors=0 for %48 [80r,96B:0)[96B,576r:1)[672B,1360r:1)[1360r,1392r:3)[1392r,1552B:2) 0@80r 1@96B-phi 2@1392r 3@1360r  weight:1.876689e-02
+Removal: %48 [80r,96B:0)[96B,576r:1)[672B,1360r:1)[1360r,1392r:3)[1392r,1552B:2) 0@80r 1@96B-phi 2@1392r 3@1360r  weight:1.876689e-02
+Assigning to physical register ECX: %48 [80r,96B:0)[96B,576r:1)[672B,1360r:1)[1360r,1392r:3)[1392r,1552B:2) 0@80r 1@96B-phi 2@1392r 3@1360r  weight:1.876689e-02
+Assigning to physical register RAX: %23 [32r,96B:1)[96B,448B:0)[672B,752r:0)[752r,880B:4)[880B,976r:0)[976r,1104B:3)[1104B,1200r:0)[1200r,1328B:2)[1328B,1424r:0)[1424r,1552B:5) 0@96B-phi 1@32r 2@1200r 3@976r 4@752r 5@1424r  weight:1.292798e-01
+Assigning to physical register EDX: %4 [320r,448B:0)[880B,912r:0)[912r,944r:1)[1104B,1136r:0)[1136r,1168r:2)[1328B,1392r:0) 0@320r 1@912r 2@1136r  weight:1.070442e-01
+Assigning to physical register RSI: %25 [16r,96B:1)[96B,544r:0)[672B,720r:0)[720r,880B:3)[880B,1168r:0)[1168r,1328B:2)[1328B,1552B:0) 0@96B-phi 1@16r 2@1168r 3@720r  weight:1.843473e-02
+Assigning to physical register R8D: %47 [64r,96B:0)[96B,560r:1)[672B,944r:1)[944r,1104B:2)[1104B,1552B:1) 0@64r 1@96B-phi 2@944r  weight:9.952139e-03

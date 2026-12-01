@@ -1,0 +1,6 @@
+********** USCC REGISTER ALLOCATION **********
+********** Function: main
+NUM_COLORS=2
+Found neighbors=0 for %8 [16r,48B:0)[48B,160r:2)[160r,208B:1)[208B,304r:2) 0@16r 1@160r 2@48B-phi  weight:1.409302e-01
+Removal: %8 [16r,48B:0)[48B,160r:2)[160r,208B:1)[208B,304r:2) 0@16r 1@160r 2@48B-phi  weight:1.409302e-01
+Assigning to physical register ESI: %8 [16r,48B:0)[48B,160r:2)[160r,208B:1)[208B,304r:2) 0@16r 1@160r 2@48B-phi  weight:1.409302e-01

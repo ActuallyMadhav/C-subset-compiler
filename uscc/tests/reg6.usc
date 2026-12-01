@@ -1,0 +1,21 @@
+// reg6.usc
+// Register allocation test where a spill is required with six colors
+
+int show(int value) {
+    printf("%d\n", value);
+    return value + 1;
+}
+
+int main() {
+    int a = show(1);
+    int b = show(a);
+    int c = show(b);
+    int d = show(c);
+    int e = show(d);
+    int f = show(e);
+    int g = show(f);
+    int h = show(g);
+
+    printf("%d\n", a + b + c + d + e + f + g + h);
+    return 0;
+}

@@ -1,0 +1,15 @@
+********** USCC REGISTER ALLOCATION **********
+********** Function: multiply
+NUM_COLORS=2
+Found neighbors=1 for %1 [16r,64r:0) 0@16r  weight:4.508928e-03
+Removal: %1 [16r,64r:0) 0@16r  weight:4.508928e-03
+Found neighbors=0 for %2 [32r,64r:0)[64r,80r:1) 0@32r 1@64r  weight:INF
+Removal: %2 [32r,64r:0)[64r,80r:1) 0@32r 1@64r  weight:INF
+Assigning to physical register EAX: %2 [32r,64r:0)[64r,80r:1) 0@32r 1@64r  weight:INF
+Assigning to physical register ESI: %1 [16r,64r:0) 0@16r  weight:4.508928e-03
+********** USCC REGISTER ALLOCATION **********
+********** Function: main
+NUM_COLORS=2
+Found neighbors=0 for %2 [96r,192r:0) 0@96r  weight:4.072580e-03
+Removal: %2 [96r,192r:0) 0@96r  weight:4.072580e-03
+Assigning to physical register EAX: %2 [96r,192r:0) 0@96r  weight:4.072580e-03

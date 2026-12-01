@@ -1,0 +1,12 @@
+********** USCC REGISTER ALLOCATION **********
+********** Function: main
+NUM_COLORS=2
+Found neighbors=0 for %0 [16r,32r:0) 0@16r  weight:INF
+Removal: %0 [16r,32r:0) 0@16r  weight:INF
+Found neighbors=0 for %4 [128r,160r:0) 0@128r  weight:2.337963e-03
+Removal: %4 [128r,160r:0) 0@128r  weight:2.337963e-03
+Found neighbors=0 for %6 [224r,272r:0) 0@224r  weight:2.254464e-03
+Removal: %6 [224r,272r:0) 0@224r  weight:2.254464e-03
+Assigning to physical register RSI: %6 [224r,272r:0) 0@224r  weight:2.254464e-03
+Assigning to physical register RSI: %4 [128r,160r:0) 0@128r  weight:2.337963e-03
+Assigning to physical register YMM0: %0 [16r,32r:0) 0@16r  weight:INF
