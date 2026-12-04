@@ -46,6 +46,7 @@
 #include "llvm/IR/PassManager.h"
 #include "llvm/InitializePasses.h"
 #include "llvm/PassRegistry.h"
+#include <cstddef>
 #undef DEBUG
 #include "llvm/Support/Debug.h"
 #include "llvm/Support/raw_ostream.h"
@@ -115,10 +116,17 @@ namespace {
 
         void enqueueImpl(const LiveInterval *LI) override {
 	        // PA7: Implement
+			stack.push_back(LI);	// push to back of stack
         }
 
         const LiveInterval *dequeue() override {
 	        // PA7: Implement
+			size_t size = stack.size();
+			if(size){
+				auto back = stack[size-1];	// pop_back() returns null ptr so we need to read and store the val before popping to return
+				stack.pop_back();
+				return back;
+			}			
           return nullptr;
         }
 
@@ -264,6 +272,11 @@ bool RAUSCC::runOnMachineFunction(MachineFunction &mf) {
 		createInlineSpiller(SpillerAnalyses, *MF, *VRM, VRAI, Matrix));
 
 	// PA7: Implement
+	initGraph();
+	for(size_t i = 0; i < liveIntervals.size(); i++){
+		llvm::errs() << interferenceGraph[liveIntervals[i]].size() << '\n';
+		liveIntervals[i]->dump();
+	}
 
 	// Diagnostic output before rewriting
 	LLVM_DEBUG(dbgs() << "Post alloc VirtRegMap:\n" << *VRM << "\n");
@@ -276,6 +289,39 @@ bool RAUSCC::runOnMachineFunction(MachineFunction &mf) {
 void RAUSCC::initGraph() {
 	// PA7: Implement
 
+	// first clear all 3 containers
+	interferenceGraph.clear();
+	liveIntervals.clear();
+	stack.clear();
+
+	// copied from pa7 pdf
+	// change the index into a register
+	for (unsigned i = 0, e = MRI->getNumVirtRegs(); i != e; ++i) {
+		// reg ID
+		Register Reg = Register::index2VirtReg(i);
+		// if is not a DEBUG register
+		if (MRI->reg_nodbg_empty(Reg))
+			continue;
+		// get the respective LiveInterval
+		const LiveInterval *VirtReg = &LIS->getInterval(Reg);
+
+		liveIntervals.push_back(VirtReg);	// add to liveIntervals
+
+		interferenceGraph.insert({VirtReg, {}});	// insert as a key into interferenceGraph
+	}
+
+	for(size_t i = 0; i < liveIntervals.size(); i++){
+		for(size_t j = i + 1; j < liveIntervals.size(); j++){
+			const LiveInterval* interval_i = liveIntervals[i];
+			const LiveInterval* interval_j = liveIntervals[j];
+
+			if(interval_i->overlaps(*interval_j)){
+				// create an edge in the graph that goes in both directions
+				interferenceGraph[interval_i].insert(interval_j);
+				interferenceGraph[interval_j].insert(interval_i);
+			}
+		}
+	}
 }
 
 void RAUSCC::simplifyGraph()
