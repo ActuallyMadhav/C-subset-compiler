@@ -123,7 +123,7 @@ namespace {
 	        // PA7: Implement
 			size_t size = stack.size();
 			if(size){
-				auto back = stack[size-1];	// pop_back() returns null ptr so we need to read and store the val before popping to return
+				auto back = stack[size-1];	// pop_back() returns void so we need to read and store the val before popping to return
 				stack.pop_back();
 				return back;
 			}			
@@ -148,6 +148,10 @@ namespace {
 
 		void initGraph();
 		void simplifyGraph();
+
+		// helper function
+		void removalHelper(const LiveInterval* node);
+
         unsigned allocation();
 		static char ID;
 	};
@@ -273,10 +277,10 @@ bool RAUSCC::runOnMachineFunction(MachineFunction &mf) {
 
 	// PA7: Implement
 	initGraph();
-	for(size_t i = 0; i < liveIntervals.size(); i++){
-		llvm::errs() << interferenceGraph[liveIntervals[i]].size() << '\n';
-		liveIntervals[i]->dump();
-	}
+	// for(size_t i = 0; i < liveIntervals.size(); i++){
+	// 	llvm::errs() << interferenceGraph[liveIntervals[i]].size() << '\n';
+	// 	liveIntervals[i]->dump();
+	// }
 
 	// Diagnostic output before rewriting
 	LLVM_DEBUG(dbgs() << "Post alloc VirtRegMap:\n" << *VRM << "\n");
@@ -327,7 +331,62 @@ void RAUSCC::initGraph() {
 void RAUSCC::simplifyGraph()
 {
 	// PA7: Implement
+	while(!interferenceGraph.empty()){
+		bool rescanFlag = false;
 
+		for(size_t i = 0; i < liveIntervals.size(); i++){
+			if(!interferenceGraph.count(liveIntervals[i])){
+				continue;
+			}
+			if(interferenceGraph[liveIntervals[i]].size() < NUM_COLORS){
+				size_t numOfNeighbors = interferenceGraph[liveIntervals[i]].size();
+
+				llvm::errs() << "Found neighbors=" << numOfNeighbors << " for ";
+				liveIntervals[i]->dump();
+				llvm::errs() << "Removal: ";
+				liveIntervals[i]->dump();
+
+				removalHelper(liveIntervals[i]);
+				enqueue(liveIntervals[i]);
+
+				rescanFlag = true;
+				
+				break;
+			}
+		}
+
+		if(!rescanFlag){
+			const LiveInterval* best = nullptr;
+
+			for(size_t i = 0; i < liveIntervals.size(); i++){
+				if(!interferenceGraph.count(liveIntervals[i])){
+					continue;
+				}
+				if(best == nullptr || liveIntervals[i]->weight() < best->weight()){
+					best = liveIntervals[i];
+				}
+			}
+			size_t numOfNeighbors = interferenceGraph[best].size();
+			llvm::errs() << "Spill candidate (neighbors=" << numOfNeighbors << ") pushed optimistically: ";
+			best->dump();
+			llvm::errs() << "Note: This node would have been spilled in Chaitin, " << "but is pushed to stack optimistically.\n";
+			enqueue(best);
+			removalHelper(best);
+			llvm::errs() << "Removal: ";
+			best->dump();
+		}
+	}
+}
+
+// helper function to remove erase neighbour's set and then its own oentry
+void RAUSCC::removalHelper(const LiveInterval* node){
+	auto& neighbourSet = interferenceGraph[node];
+
+	for(auto& neighbour : neighbourSet){
+		interferenceGraph[neighbour].erase(node);
+	}
+
+	interferenceGraph.erase(node);
 }
 
 unsigned RAUSCC::allocation() {
