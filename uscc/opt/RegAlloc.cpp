@@ -276,11 +276,35 @@ bool RAUSCC::runOnMachineFunction(MachineFunction &mf) {
 		createInlineSpiller(SpillerAnalyses, *MF, *VRM, VRAI, Matrix));
 
 	// PA7: Implement
-	initGraph();
+
+	//initGraph();
 	// for(size_t i = 0; i < liveIntervals.size(); i++){
 	// 	llvm::errs() << interferenceGraph[liveIntervals[i]].size() << '\n';
 	// 	liveIntervals[i]->dump();
 	// }
+
+	spillOccurred = true;
+	
+	while(spillOccurred){
+		spillOccurred = false;
+
+		for (unsigned i = 0, e = MRI->getNumVirtRegs(); i != e; ++i) {
+			// reg ID
+			Register Reg = Register::index2VirtReg(i);
+			// if is not a DEBUG register
+			if (MRI->reg_nodbg_empty(Reg))
+				continue;
+			if (VRM->hasPhys(Reg)) {
+				// Remove it from the Interference Matrix;
+				// this also clears its mapping in VirtRegMap
+				Matrix->unassign(LIS->getInterval(Reg));
+			}
+		}
+
+		initGraph();
+		simplifyGraph();
+		allocation();
+	}
 
 	// Diagnostic output before rewriting
 	LLVM_DEBUG(dbgs() << "Post alloc VirtRegMap:\n" << *VRM << "\n");
